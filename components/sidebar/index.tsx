@@ -2,7 +2,7 @@ import React from "react";
 import SideBarHeader from "./header";
 
 export const SideBar = () => {
-  return <div>
-    <SideBarHeader/>
+  return <div className="min-w-96    px-3      bg-card h-screen">
+    <SideBarHeader/>k
   </div>;
 };
